@@ -1,3 +1,5 @@
+
+
 # ChatGPT Exporter
 
 A simple Chrome extension to export your current ChatGPT conversation into a clean and readable **Markdown (.md)** file with proper formatting (including code blocks, roles, and structure).
@@ -15,6 +17,7 @@ A simple Chrome extension to export your current ChatGPT conversation into a cle
 1. Clone or download this repository:
    ```bash
    git clone https://github.com/yang-shuohao/chatgpt-export.git
+   ```
 2. Open Google Chrome and go to:chrome://extensions/
 3. Enable Developer mode (toggle in top right corner)
 4. Click "Load unpacked", then select the folder where you downloaded/cloned the extension.
